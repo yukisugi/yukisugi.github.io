@@ -1,5 +1,5 @@
 ---
-title: "学会発表：ICBBS2026で大学院生の藤原拓朗さんがポスター賞を受賞しました"
+title: "ポスター賞を受賞しました：ICBBS 2026（藤原拓朗さん）"
 date: 2026-11-27
 tags: [borna, award]
 ---
@@ -13,7 +13,7 @@ tags: [borna, award]
 関連する研究は[Researchページ](/research/borna/)にまとめています。
 
 <div style="display:flex; flex-wrap:nowrap; gap:1rem; margin-top:3rem;">
-<blockquote class="twitter-tweet" data-width="300" style="flex:1 1 0; min-width:0;"><a href="https://twitter.com/LeuGluMet0Asp/status/2126816421158199605">藤原拓朗さんのX投稿</a></blockquote>
+<blockquote class="twitter-tweet" data-width="300" style="flex:1 1 0; min-width:0;"><a href="https://twitter.com/LeuGluMet0Asp/status/2126816421158199605"></a></blockquote>
 <blockquote class="twitter-tweet" data-width="300" style="flex:1 1 0; min-width:0;"><a href="https://twitter.com/yuki_sugi/status/2126727721862709425"></a></blockquote>
 <blockquote class="twitter-tweet" data-width="300" style="flex:1 1 0; min-width:0;"><a href="https://twitter.com/icbbs2026_busan/status/2126210998080241758"></a></blockquote>
 </div>
